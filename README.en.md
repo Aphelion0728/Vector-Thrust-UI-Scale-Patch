@@ -16,7 +16,7 @@
 
 [Download](#download) · [What it fixes](#what-it-fixes) · [Install](#install) · [Usage](#usage) · [FAQ](#faq) · [中文](README.md)
 
-<a href="https://github.com/Aphelion0728/Vector-Thrust-UI-Scale-Patch/releases/download/v0.8/VTUIPatch_Setup.exe"><img src="docs/download-en.svg" alt="Free download Windows installer · x64" width="232" height="64"></a>
+<a href="https://github.com/Aphelion0728/Vector-Thrust-UI-Scale-Patch/releases/download/v0.8/VTUIPatch_Setup.exe"><img alt="Download the standard installer" src="https://img.shields.io/badge/Download-VTUIPatch__Setup.exe-3ec46d?style=for-the-badge&logo=windows&logoColor=white"></a>
 
 </div>
 
