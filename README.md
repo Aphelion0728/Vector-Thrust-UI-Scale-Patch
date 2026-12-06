@@ -13,9 +13,9 @@
 <a href="LICENSE"><img alt="License MIT" src="https://img.shields.io/badge/License-MIT-blue?style=flat-square"></a>
 <a href="https://github.com/Aphelion0728/Vector-Thrust-UI-Scale-Patch/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Aphelion0728/Vector-Thrust-UI-Scale-Patch?style=flat-square"></a>
 
-[下载](#下载) · [修复内容](#修复内容) · [安装](#安装) · [使用](#使用) · [常见问题](#常见问题) · [English](README.en.md)
-
 <a href="https://github.com/Aphelion0728/Vector-Thrust-UI-Scale-Patch/releases/download/v0.8/VTUIPatch_Setup.exe"><img alt="下载标准安装包" src="https://img.shields.io/badge/Download-VTUIPatch__Setup.exe-3ec46d?style=for-the-badge&logo=windows&logoColor=white"></a>
+
+[下载](#下载) · [修复内容](#修复内容) · [安装](#安装) · [使用](#使用) · [常见问题](#常见问题)
 
 </div>
 
