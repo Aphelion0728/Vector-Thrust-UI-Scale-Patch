@@ -4,7 +4,7 @@
 
 **中文** | [English](README.en.md)
 
-**让高分屏下的 VectorThrust UI 回到它该在的位置。**
+**让高分屏下的 VectorThrust UI 保持正常大小。**
 
 <a href="https://github.com/Aphelion0728/Vector-Thrust-UI-Scale-Patch/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/Aphelion0728/Vector-Thrust-UI-Scale-Patch?style=flat-square&color=3ec46d"></a>
 <img alt="Windows · Steam" src="https://img.shields.io/badge/Windows-Steam%20build-0078D6?style=flat-square&logo=windows&logoColor=white">
@@ -21,7 +21,7 @@
 
 ---
 
-**VectorThrust UI 缩放补丁（vtui-patch）** 用于修复 VectorThrust（Steam 版）在高分屏下的 UI 缩放错位。游戏原生界面按 720p 像素布局；启用游戏自带的 UI 缩放后，菜单悬浮高亮、鼠标命中和 HUD 投影会出现偏移。本补丁把 UI 逻辑尺寸固定为 720p（宽度按物理宽高比换算），并修正游戏内部若干处把“物理鼠标坐标 / 物理视口尺寸”直接当作“逻辑 UI 坐标”使用的问题。
+**VectorThrust UI 缩放补丁（vtui-patch）** 用于修复 VectorThrust（Steam 版）在高分屏下的 UI 过小的问题。游戏原生界面按 720p 像素布局；启用游戏自带的 UI 缩放后，菜单悬浮高亮、鼠标命中和 HUD 投影会出现偏移。本补丁把 UI 逻辑尺寸固定为 720p（宽度按物理宽高比换算），并修正游戏内部若干处把“物理鼠标坐标 / 物理视口尺寸”直接当作“逻辑 UI 坐标”使用的问题。
 
 > 本仓库只包含补丁源码与安装向导，不包含任何游戏文件。请使用你自己合法拥有的游戏副本。
 
