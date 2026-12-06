@@ -11,6 +11,7 @@
 <img alt="UI logical size 720p" src="https://img.shields.io/badge/UI-720p%20logical-8A5A44?style=flat-square">
 <img alt="Python 3.10+" src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white">
 <a href="LICENSE"><img alt="License MIT" src="https://img.shields.io/badge/License-MIT-blue?style=flat-square"></a>
+<a href="https://github.com/Aphelion0728/Vector-Thrust-UI-Scale-Patch/releases"><img alt="Total downloads" src="https://img.shields.io/github/downloads/Aphelion0728/Vector-Thrust-UI-Scale-Patch/total?style=flat-square&color=3ec46d"></a>
 <a href="https://github.com/Aphelion0728/Vector-Thrust-UI-Scale-Patch/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Aphelion0728/Vector-Thrust-UI-Scale-Patch?style=flat-square"></a>
 
 [Download](#download) · [What it fixes](#what-it-fixes) · [Install](#install) · [Usage](#usage) · [FAQ](#faq) · [中文](README.md)
