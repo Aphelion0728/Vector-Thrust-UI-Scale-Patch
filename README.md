@@ -7,16 +7,12 @@
 **让高分屏下的 VectorThrust UI 保持正常大小。**
 
 <a href="https://github.com/Aphelion0728/Vector-Thrust-UI-Scale-Patch/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/Aphelion0728/Vector-Thrust-UI-Scale-Patch?style=flat-square&color=3ec46d"></a>
-<a href="https://github.com/Aphelion0728/Vector-Thrust-UI-Scale-Patch/releases"><img alt="发布日期" src="https://img.shields.io/github/release-date/Aphelion0728/Vector-Thrust-UI-Scale-Patch?style=flat-square&color=3ec46d"></a>
-<a href="https://github.com/Aphelion0728/Vector-Thrust-UI-Scale-Patch/commits/main"><img alt="最后提交" src="https://img.shields.io/github/last-commit/Aphelion0728/Vector-Thrust-UI-Scale-Patch?style=flat-square&color=3ec46d"></a>
-<a href="https://github.com/Aphelion0728/Vector-Thrust-UI-Scale-Patch/releases"><img alt="总下载量" src="https://img.shields.io/github/downloads/Aphelion0728/Vector-Thrust-UI-Scale-Patch/total?style=flat-square&color=3ec46d"></a>
-<a href="https://github.com/Aphelion0728/Vector-Thrust-UI-Scale-Patch/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Aphelion0728/Vector-Thrust-UI-Scale-Patch?style=flat-square"></a>
-<a href="https://github.com/Aphelion0728/Vector-Thrust-UI-Scale-Patch/forks"><img alt="Forks" src="https://img.shields.io/github/forks/Aphelion0728/Vector-Thrust-UI-Scale-Patch?style=flat-square&color=0078D6"></a>
-<a href="https://github.com/Aphelion0728/Vector-Thrust-UI-Scale-Patch/issues"><img alt="Issues" src="https://img.shields.io/github/issues/Aphelion0728/Vector-Thrust-UI-Scale-Patch?style=flat-square&color=0078D6"></a>
 <img alt="Windows · Steam" src="https://img.shields.io/badge/Windows-Steam%20build-0078D6?style=flat-square&logo=windows&logoColor=white">
 <img alt="UI logical size 720p" src="https://img.shields.io/badge/UI-720p%20logical-8A5A44?style=flat-square">
 <img alt="Python 3.10+" src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white">
 <a href="LICENSE"><img alt="License MIT" src="https://img.shields.io/github/license/Aphelion0728/Vector-Thrust-UI-Scale-Patch?style=flat-square&color=blue"></a>
+<a href="https://github.com/Aphelion0728/Vector-Thrust-UI-Scale-Patch/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Aphelion0728/Vector-Thrust-UI-Scale-Patch?style=flat-square"></a>
+<a href="https://github.com/Aphelion0728/Vector-Thrust-UI-Scale-Patch/releases"><img alt="总下载量" src="https://img.shields.io/github/downloads/Aphelion0728/Vector-Thrust-UI-Scale-Patch/total?style=flat-square&color=3ec46d"></a>
 
 [下载](#下载) · [修复内容](#修复内容) · [安装](#安装) · [使用](#使用) · [常见问题](#常见问题)
 
